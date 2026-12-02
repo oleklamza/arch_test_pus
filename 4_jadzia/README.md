@@ -24,38 +24,26 @@ Podczas wstępnej rozmowy na temat wymagań udało się zanotować tyle:
 
 ## Kluczowe zagadnienia
 
-**AO:**
+## AO
+- Projektowanie API REST i identyfikacja zasobów oraz operacji biznesowych.
+- Dobór metod HTTP i projektowanie endpointów.
+- Projektowanie struktur żądań i odpowiedzi (JSON).
+- Stosowanie kodów statusu HTTP i definiowanie obsługi błędów.
+- Definiowanie reguł walidacji i ograniczeń danych API.
+- Projektowanie i dokumentowanie kontraktu API z wykorzystaniem OpenAPI.
 
-- projektowanie API i kontraktów REST
-- identyfikacja zasobów i operacji biznesowych
-- dobór metod HTTP i projektowanie endpointów
-- projektowanie struktur żądań i odpowiedzi (JSON)
-- stosowanie kodów statusu HTTP
-- definiowanie reguł walidacji i ograniczeń API
-- dokumentowanie kontraktu API z wykorzystaniem OpenAPI
+## TO
+- Projektowanie testów API na podstawie specyfikacji OpenAPI.
+- Wykorzystanie mock serverów do symulowania działania API.
+- Testowanie poprawności żądań i odpowiedzi oraz zgodności z kontraktem API.
+- Weryfikacja kodów statusu HTTP i struktur danych JSON.
+- Testowanie scenariuszy pozytywnych i negatywnych, w tym parametrów i ograniczeń danych.
+- Przygotowywanie asercji i automatyzacja testów API z wykorzystaniem Bruno.
 
-**TO:**
-
-- projektowanie testów API na podstawie specyfikacji OpenAPI
-- testowanie poprawności żądań i odpowiedzi
-- weryfikacja kodów statusu HTTP i struktur JSON
-- testowanie scenariuszy pozytywnych i negatywnych
-- testowanie parametrów, ograniczeń i walidacji danych
-- testowanie filtrowania i wyszukiwania zasobów
-- wykorzystanie mock serverów do symulowania API
-- przygotowywanie asercji i automatyzacja testów API
-- weryfikacja zgodności odpowiedzi z kontraktem API
-
-**PUS:**
-
-- podstawy specyfikacji OpenAPI
-- struktura dokumentu OpenAPI (`paths`, `operations`, `parameters`, `requestBody`, `responses`)
-- definiowanie schematów danych (`components/schemas`)
-- wykorzystanie referencji (`$ref`)
-- definiowanie przykładów żądań i odpowiedzi (`example`, `examples`)
-- definiowanie ograniczeń i walidacji danych (`required`, `enum`, `minimum`, `maximum`, `minLength`, `maxLength`)
-- generowanie dokumentacji API w Swagger UI
-- uruchamianie mock servera Prism na podstawie specyfikacji OpenAPI
-- importowanie specyfikacji OpenAPI do Bruno
-- organizowanie kolekcji żądań i konfiguracja środowisk w Bruno
-- przygotowywanie testów i asercji w Bruno
+## PUS
+- Podstawy specyfikacji OpenAPI i struktura dokumentu.
+- Definiowanie operacji API (`paths`, `parameters`, `requestBody`, `responses`).
+- Definiowanie schematów danych i wykorzystanie referencji (`components/schemas`, `$ref`).
+- Definiowanie przykładów żądań i odpowiedzi oraz ograniczeń danych (`example`, `examples`, `required`, `enum`, `minimum`, `maximum`, `minLength`, `maxLength`).
+- Walidacja specyfikacji OpenAPI i generowanie dokumentacji API z wykorzystaniem Swagger Editor i Swagger UI.
+- Uruchamianie mock servera Prism na podstawie specyfikacji OpenAPI oraz importowanie specyfikacji i przygotowywanie kolekcji żądań w Bruno.
